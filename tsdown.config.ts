@@ -14,6 +14,7 @@ export default defineConfig({
     ],
     outDir: "dist",
     format: "esm",
+    fixedExtension: false,
     platform: "node",
     target: "es2024",
     sourcemap: false,
