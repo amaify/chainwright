@@ -79,7 +79,7 @@
         "node": ">=22.18"
     },
     "scripts": {
-        "build": "tsup",
+        "build": "tsdown",
         "changeset": "changeset",
         "version-package": "changeset version",
         "release": "pnpm run build && changeset publish",
@@ -91,29 +91,28 @@
         "check:ci": "pnpm run lint && pnpm run check:types",
         "format": "biome format --write ./src",
         "tests:e2e:debug": "playwright test --config=tests/playwright.config.ts --debug",
-        "tests:e2e:ui": "playwright test --config=tests/playwright.config.ts --ui",
-        "add:wallet": "tsx scripts/add-wallet.ts"
+        "tests:e2e:ui": "playwright test --config=tests/playwright.config.ts --ui"
     },
     "peerDependencies": {
         "@playwright/test": "1.62.1"
     },
     "devDependencies": {
         "@biomejs/biome": "2.5.7",
-        "@changesets/cli": "^2.31.1",
+        "@changesets/cli": "^3.1.0",
         "@playwright/test": "1.62.1",
-        "@types/adm-zip": "^0.5.8",
+        "@types/adm-zip": "^0.6.0",
         "@types/cli-progress": "^3.11.6",
-        "@types/node": "^26.2.0",
-        "tsup": "^8.5.1",
-        "tsx": "^4.23.12",
-        "typescript": "^5.9.3",
-        "vitest": "^4.1.10"
+        "@types/node": "^26.6.11",
+        "tsdown": "^0.23.8",
+        "tsx": "^4.23.15",
+        "typescript": "^7.0.2",
+        "vitest": "^5.1.2"
     },
     "dependencies": {
-        "@inquirer/checkbox": "^5.2.1",
-        "adm-zip": "^0.6.0",
+        "@inquirer/checkbox": "^5.3.1",
+        "adm-zip": "^0.6.1",
         "cli-progress": "^3.12.0",
-        "commander": "^15.0.0",
-        "prool": "^0.2.14"
+        "commander": "^15.1.0",
+        "prool": "^0.3.0"
     }
 }

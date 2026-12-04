@@ -1,4 +1,4 @@
-import { defineConfig } from "tsup";
+import { defineConfig } from "tsdown";
 
 export default defineConfig({
     name: "chainwright",
@@ -12,16 +12,17 @@ export default defineConfig({
         "src/wallets/phantom/index.ts",
         "src/wallets/solflare/index.ts",
     ],
-    external: ["@inquirer/checkbox", "@playwright/test", "adm-zip", "cli-progress", "commander"],
     outDir: "dist",
     format: "esm",
+    fixedExtension: false,
     platform: "node",
     target: "es2024",
     sourcemap: false,
     clean: true,
     dts: true,
-    splitting: false,
-    bundle: true,
     shims: true,
     minify: true,
+    deps: {
+        neverBundle: ["@inquirer/checkbox", "@playwright/test", "adm-zip", "cli-progress", "commander"],
+    },
 });
