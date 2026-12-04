@@ -100,19 +100,19 @@
         "@biomejs/biome": "2.5.7",
         "@changesets/cli": "^3.1.0",
         "@playwright/test": "1.62.1",
-        "@types/adm-zip": "^0.5.8",
+        "@types/adm-zip": "^0.6.0",
         "@types/cli-progress": "^3.11.6",
-        "@types/node": "^26.2.0",
+        "@types/node": "^26.6.11",
         "tsdown": "^0.23.8",
-        "tsx": "^4.23.12",
+        "tsx": "^4.23.15",
         "typescript": "^7.0.2",
         "vitest": "^5.1.2"
     },
     "dependencies": {
-        "@inquirer/checkbox": "^5.2.1",
-        "adm-zip": "^0.6.0",
+        "@inquirer/checkbox": "^5.3.1",
+        "adm-zip": "^0.6.1",
         "cli-progress": "^3.12.0",
-        "commander": "^15.0.0",
-        "prool": "^0.2.14"
+        "commander": "^15.1.0",
+        "prool": "^0.3.0"
     }
 }
