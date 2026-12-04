@@ -1,5 +1,12 @@
 # @tobelabs/chainwright
 
+## 0.11.3
+
+### Patch Changes
+
+- Update Playwright to the latest
+- e507b26: Update core packages to fix security vulnerabilities
+
 ## 0.11.1
 
 ### Patch Changes

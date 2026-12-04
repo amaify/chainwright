@@ -6,6 +6,7 @@ import { generateTypes } from "@/core/generate-types";
 import getSetupFunction from "@/core/get-setup-function";
 import { triggerCacheCreation } from "@/core/trigger-cache-creation";
 import type { CLIOptions, SupportedWallets } from "@/types";
+import pkg from "../../package.json" with { type: "json" };
 import { WALLET_SETUP_DIR_NAME } from "../utils/constants";
 
 const BASE_DIR = path.resolve(process.cwd(), "tests", WALLET_SETUP_DIR_NAME);
@@ -30,7 +31,7 @@ export async function clientEntry() {
     program
         .name(styleText("yellow", "Chainwright"))
         .description(styleText("green", "A CLI tool for setting up wallet cache for E2E testing of web3 applications"))
-        .version(styleText("blue", "0.0.0"));
+        .version(styleText("blue", pkg.version));
 
     program
         .argument("[dir]", "Directory containing the wallet setup functions", path.resolve(BASE_DIR))
