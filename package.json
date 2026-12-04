@@ -1,6 +1,6 @@
 {
     "name": "chainwright",
-    "version": "0.11.2",
+    "version": "0.11.3",
     "description": "Playwright Web3 wallet testing framework for end-to-end dApp automation with MetaMask, Phantom, Solflare, Petra, Meteor, and Keplr",
     "type": "module",
     "license": "MIT",
@@ -94,12 +94,12 @@
         "tests:e2e:ui": "playwright test --config=tests/playwright.config.ts --ui"
     },
     "peerDependencies": {
-        "@playwright/test": "1.62.1"
+        "@playwright/test": "1.65.2"
     },
     "devDependencies": {
         "@biomejs/biome": "2.5.7",
         "@changesets/cli": "^3.1.0",
-        "@playwright/test": "1.62.1",
+        "@playwright/test": "1.65.2",
         "@types/adm-zip": "^0.6.0",
         "@types/cli-progress": "^3.11.6",
         "@types/node": "^26.6.11",
