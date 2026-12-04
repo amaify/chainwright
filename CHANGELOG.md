@@ -5,6 +5,10 @@
 ### Patch Changes
 
 - Update Playwright to the latest
+## 0.11.2
+
+### Patch Changes
+
 - e507b26: Update core packages to fix security vulnerabilities
 
 ## 0.11.1
