@@ -1,5 +1,11 @@
 # @tobelabs/chainwright
 
+## 0.11.2
+
+### Patch Changes
+
+- e507b26: Update core packages to fix security vulnerabilities
+
 ## 0.11.1
 
 ### Patch Changes
